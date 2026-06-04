@@ -1,0 +1,137 @@
+.theme-card {
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.1), rgba(118, 75, 162, 0.05));
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 24px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.theme-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+  transition: left 0.5s ease;
+}
+
+.theme-card:hover::before {
+  left: 100%;
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.card-icon {
+  font-size: 40px;
+}
+
+.card-title {
+  flex: 1;
+}
+
+.card-title h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.theme-count {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.expand-icon {
+  font-size: 24px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.expand-icon.active {
+  transform: rotate(90deg);
+}
+
+.card-description {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.5;
+  margin-bottom: 0;
+}
+
+.card-expanded {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.themes-mini-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.theme-mini-tile {
+  background: rgba(102, 126, 234, 0.2);
+  border: 1px solid rgba(102, 126, 234, 0.3);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 11px;
+  text-align: center;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.theme-mini-tile:hover {
+  background: rgba(102, 126, 234, 0.4);
+  transform: scale(1.05);
+}
+
+.btn-expand {
+  width: 100%;
+  padding: 10px 16px;
+  font-size: 13px;
+}
+
+.pro-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: linear-gradient(135deg, #ffd700, #ffed4e);
+  color: #333;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Category Colors */
+.theme-card.neon { border-left: 4px solid #00ffff; }
+.theme-card.glitter { border-left: 4px solid #ffd700; }
+.theme-card.marble { border-left: 4px solid #c0c0c0; }
+.theme-card.halloween { border-left: 4px solid #ff6347; }
+.theme-card.holidays { border-left: 4px solid #dc143c; }
+.theme-card.south-africa { border-left: 4px solid #ffd700; }
+.theme-card.4k { border-left: 4px solid #00ff7f; }
+.theme-card.3d { border-left: 4px solid #ff1493; }
+.theme-card.cottagecore { border-left: 4px solid #daa520; }
+.theme-card.dark-academia { border-left: 4px solid #8b4513; }
+.theme-card.y2k { border-left: 4px solid #ff00ff; }
+.theme-card.space { border-left: 4px solid #1e90ff; }
+.theme-card.pastel { border-left: 4px solid #ffb6c1; }
+.theme-card.beach { border-left: 4px solid #87ceeb; }
+.theme-card.butterfly { border-left: 4px solid #ff69b4; }
+.theme-card.luxury { border-left: 4px solid #ffd700; }

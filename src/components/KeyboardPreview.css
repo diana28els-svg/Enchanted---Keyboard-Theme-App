@@ -1,0 +1,103 @@
+.keyboard-preview-section {
+  padding: 80px 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.keyboard-container {
+  background: linear-gradient(135deg, rgba(0, 0, 0, 0.5), rgba(102, 126, 234, 0.1));
+  backdrop-filter: blur(20px);
+  border: 2px solid rgba(102, 126, 234, 0.3);
+  border-radius: 20px;
+  padding: 40px 30px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.keyboard {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.keyboard-row {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.keyboard-row:nth-child(2) {
+  margin-left: 15px;
+}
+
+.keyboard-row:nth-child(3) {
+  margin-left: 35px;
+}
+
+.keyboard-key {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  color: white;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 16px 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 45px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 16px rgba(102, 126, 234, 0.3);
+}
+
+.keyboard-key:hover {
+  box-shadow: 0 12px 24px rgba(102, 126, 234, 0.5);
+  background: linear-gradient(135deg, #764ba2, #667eea);
+}
+
+.keyboard-key:active {
+  transform: scale(0.95);
+}
+
+.spacebar-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+.spacebar {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  color: white;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 16px 60px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 8px 16px rgba(102, 126, 234, 0.3);
+}
+
+.spacebar:hover {
+  box-shadow: 0 12px 24px rgba(102, 126, 234, 0.5);
+  background: linear-gradient(135deg, #764ba2, #667eea);
+}
+
+.spacebar:active {
+  transform: scale(0.98);
+}
+
+@media (max-width: 768px) {
+  .keyboard-key {
+    padding: 12px 10px;
+    min-width: 35px;
+    height: 40px;
+    font-size: 12px;
+  }
+  
+  .spacebar {
+    padding: 12px 40px;
+  }
+}
